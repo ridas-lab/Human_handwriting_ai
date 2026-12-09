@@ -1,0 +1,56 @@
+[
+    {
+        "id": 8,
+        "image": "data\\processed\\training_ready\\images\\pair_008.png",
+        "text": "Ans- Primary data is the information collected",
+        "original_image": "data\\processed\\natural\\page_01\\lines\\line_07.png",
+        "ink_width": 1021,
+        "ink_height": 43,
+        "scale": 2.9767441860465116
+    },
+    {
+        "id": 9,
+        "image": "data\\processed\\training_ready\\images\\pair_009.png",
+        "text": "directly for a study. The main methods",
+        "original_image": "data\\processed\\natural\\page_01\\lines\\line_08.png",
+        "ink_width": 880,
+        "ink_height": 45,
+        "scale": 2.8444444444444446
+    },
+    {
+        "id": 24,
+        "image": "data\\processed\\training_ready\\images\\pair_024.png",
+        "text": "for wages or salary. In rural India,",
+        "original_image": "data\\processed\\natural\\page_02\\lines\\line_07.png",
+        "ink_width": 795,
+        "ink_height": 46,
+        "scale": 2.782608695652174
+    },
+    {
+        "id": 1,
+        "image": "data\\processed\\training_ready\\images\\pair_001.png",
+        "text": "Q2.    40 - 60   words",
+        "original_image": "data\\processed\\natural\\page_01\\lines\\line_00.png",
+        "ink_width": 348,
+        "ink_height": 39,
+        "scale": 3.282051282051282
+    },
+    {
+        "id": 4,
+        "image": "data\\processed\\training_ready\\images\\pair_004.png",
+        "text": "internal assessment as per guidelines",
+        "original_image": "data\\processed\\natural\\page_01\\lines\\line_03.png",
+        "ink_width": 789,
+        "ink_height": 42,
+        "scale": 3.0476190476190474
+    },
+    {
+        "id": 21,
+        "image": "data\\processed\\training_ready\\images\\pair_021.png",
+        "text": "Meaning and Present situation of Employment",
+        "original_image": "data\\processed\\natural\\page_02\\lines\\line_04.png",
+        "ink_width": 918,
+        "ink_height": 53,
+        "scale": 2.4150943396226414
+    }
+]

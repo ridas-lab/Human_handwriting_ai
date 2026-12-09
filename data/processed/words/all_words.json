@@ -1,0 +1,197 @@
+[
+    {
+        "line": "line_04",
+        "image_width": 2150,
+        "image_height": 122,
+        "kernel_width": 13,
+        "kernel_height": 3,
+        "words": [
+            {
+                "word_id": 0,
+                "x_start": 70,
+                "x_end": 203,
+                "width": 133,
+                "height": 122
+            },
+            {
+                "word_id": 1,
+                "x_start": 249,
+                "x_end": 503,
+                "width": 254,
+                "height": 122
+            },
+            {
+                "word_id": 2,
+                "x_start": 550,
+                "x_end": 823,
+                "width": 273,
+                "height": 122
+            },
+            {
+                "word_id": 3,
+                "x_start": 875,
+                "x_end": 1035,
+                "width": 160,
+                "height": 122
+            },
+            {
+                "word_id": 4,
+                "x_start": 1059,
+                "x_end": 1320,
+                "width": 261,
+                "height": 122
+            },
+            {
+                "word_id": 5,
+                "x_start": 1343,
+                "x_end": 1520,
+                "width": 177,
+                "height": 122
+            },
+            {
+                "word_id": 6,
+                "x_start": 1563,
+                "x_end": 1693,
+                "width": 130,
+                "height": 122
+            },
+            {
+                "word_id": 7,
+                "x_start": 1720,
+                "x_end": 1901,
+                "width": 181,
+                "height": 122
+            },
+            {
+                "word_id": 8,
+                "x_start": 1924,
+                "x_end": 2088,
+                "width": 164,
+                "height": 122
+            }
+        ]
+    },
+    {
+        "line": "line_05",
+        "image_width": 2150,
+        "image_height": 124,
+        "kernel_width": 13,
+        "kernel_height": 3,
+        "words": [
+            {
+                "word_id": 0,
+                "x_start": 66,
+                "x_end": 238,
+                "width": 172,
+                "height": 124
+            },
+            {
+                "word_id": 1,
+                "x_start": 276,
+                "x_end": 393,
+                "width": 117,
+                "height": 124
+            },
+            {
+                "word_id": 2,
+                "x_start": 448,
+                "x_end": 571,
+                "width": 123,
+                "height": 124
+            },
+            {
+                "word_id": 3,
+                "x_start": 627,
+                "x_end": 802,
+                "width": 175,
+                "height": 124
+            },
+            {
+                "word_id": 4,
+                "x_start": 833,
+                "x_end": 994,
+                "width": 161,
+                "height": 124
+            },
+            {
+                "word_id": 5,
+                "x_start": 1032,
+                "x_end": 1292,
+                "width": 260,
+                "height": 124
+            },
+            {
+                "word_id": 6,
+                "x_start": 1343,
+                "x_end": 1646,
+                "width": 303,
+                "height": 124
+            },
+            {
+                "word_id": 7,
+                "x_start": 1682,
+                "x_end": 1855,
+                "width": 173,
+                "height": 124
+            }
+        ]
+    },
+    {
+        "line": "line_06",
+        "image_width": 2150,
+        "image_height": 121,
+        "kernel_width": 13,
+        "kernel_height": 3,
+        "words": [
+            {
+                "word_id": 0,
+                "x_start": 59,
+                "x_end": 355,
+                "width": 296,
+                "height": 121
+            },
+            {
+                "word_id": 1,
+                "x_start": 435,
+                "x_end": 518,
+                "width": 83,
+                "height": 121
+            },
+            {
+                "word_id": 2,
+                "x_start": 577,
+                "x_end": 798,
+                "width": 221,
+                "height": 121
+            },
+            {
+                "word_id": 3,
+                "x_start": 859,
+                "x_end": 1127,
+                "width": 268,
+                "height": 121
+            },
+            {
+                "word_id": 4,
+                "x_start": 1248,
+                "x_end": 1466,
+                "width": 218,
+                "height": 121
+            },
+            {
+                "word_id": 5,
+                "x_start": 1512,
+                "x_end": 1639,
+                "width": 127,
+                "height": 121
+            },
+            {
+                "word_id": 6,
+                "x_start": 1676,
+                "x_end": 1851,
+                "width": 175,
+                "height": 121
+            }
+        ]
+    }
+]

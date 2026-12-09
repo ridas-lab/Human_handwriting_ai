@@ -1,0 +1,129 @@
+{
+    "source_image": "C:\\handwriting-ai\\data\\raw\\page_04.png",
+    "page_name": "page_04",
+    "original_width": 924,
+    "original_height": 1280,
+    "line_count": 17,
+    "word_segmentation": false,
+    "lines": [
+        {
+            "line_id": 0,
+            "y_start": 0,
+            "y_end": 35,
+            "height": 35,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_04\\lines\\line_00.png"
+        },
+        {
+            "line_id": 1,
+            "y_start": 39,
+            "y_end": 85,
+            "height": 46,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_04\\lines\\line_01.png"
+        },
+        {
+            "line_id": 2,
+            "y_start": 134,
+            "y_end": 184,
+            "height": 50,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_04\\lines\\line_02.png"
+        },
+        {
+            "line_id": 3,
+            "y_start": 185,
+            "y_end": 231,
+            "height": 46,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_04\\lines\\line_03.png"
+        },
+        {
+            "line_id": 4,
+            "y_start": 236,
+            "y_end": 282,
+            "height": 46,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_04\\lines\\line_04.png"
+        },
+        {
+            "line_id": 5,
+            "y_start": 286,
+            "y_end": 331,
+            "height": 45,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_04\\lines\\line_05.png"
+        },
+        {
+            "line_id": 6,
+            "y_start": 338,
+            "y_end": 382,
+            "height": 44,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_04\\lines\\line_06.png"
+        },
+        {
+            "line_id": 7,
+            "y_start": 388,
+            "y_end": 433,
+            "height": 45,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_04\\lines\\line_07.png"
+        },
+        {
+            "line_id": 8,
+            "y_start": 531,
+            "y_end": 576,
+            "height": 45,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_04\\lines\\line_08.png"
+        },
+        {
+            "line_id": 9,
+            "y_start": 585,
+            "y_end": 628,
+            "height": 43,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_04\\lines\\line_09.png"
+        },
+        {
+            "line_id": 10,
+            "y_start": 724,
+            "y_end": 770,
+            "height": 46,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_04\\lines\\line_10.png"
+        },
+        {
+            "line_id": 11,
+            "y_start": 776,
+            "y_end": 820,
+            "height": 44,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_04\\lines\\line_11.png"
+        },
+        {
+            "line_id": 12,
+            "y_start": 826,
+            "y_end": 871,
+            "height": 45,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_04\\lines\\line_12.png"
+        },
+        {
+            "line_id": 13,
+            "y_start": 878,
+            "y_end": 921,
+            "height": 43,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_04\\lines\\line_13.png"
+        },
+        {
+            "line_id": 14,
+            "y_start": 970,
+            "y_end": 1019,
+            "height": 49,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_04\\lines\\line_14.png"
+        },
+        {
+            "line_id": 15,
+            "y_start": 1073,
+            "y_end": 1120,
+            "height": 47,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_04\\lines\\line_15.png"
+        },
+        {
+            "line_id": 16,
+            "y_start": 1125,
+            "y_end": 1164,
+            "height": 39,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_04\\lines\\line_16.png"
+        }
+    ]
+}

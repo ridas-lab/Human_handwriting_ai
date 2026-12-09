@@ -1,0 +1,18 @@
+{
+    "version": "8E",
+    "input_pairs": 30,
+    "valid_pairs": 30,
+    "processed_pairs": 30,
+    "processing_errors": [],
+    "train_pairs": 24,
+    "validation_pairs": 6,
+    "target_height": 128,
+    "random_seed": 42,
+    "statistics": {
+        "median_ink_width": 871.0,
+        "mean_ink_width": 818.1,
+        "median_ink_height": 45.5,
+        "median_scale": 2.8135265700483094
+    },
+    "invalid_pairs": []
+}

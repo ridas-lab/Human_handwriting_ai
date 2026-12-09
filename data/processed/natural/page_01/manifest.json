@@ -1,0 +1,122 @@
+{
+    "source_image": "C:\\handwriting-ai\\data\\raw\\page_01.png",
+    "page_name": "page_01",
+    "original_width": 1085,
+    "original_height": 1450,
+    "line_count": 16,
+    "word_segmentation": false,
+    "lines": [
+        {
+            "line_id": 0,
+            "y_start": 70,
+            "y_end": 113,
+            "height": 43,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_01\\lines\\line_00.png"
+        },
+        {
+            "line_id": 1,
+            "y_start": 120,
+            "y_end": 167,
+            "height": 47,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_01\\lines\\line_01.png"
+        },
+        {
+            "line_id": 2,
+            "y_start": 172,
+            "y_end": 217,
+            "height": 45,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_01\\lines\\line_02.png"
+        },
+        {
+            "line_id": 3,
+            "y_start": 221,
+            "y_end": 265,
+            "height": 44,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_01\\lines\\line_03.png"
+        },
+        {
+            "line_id": 4,
+            "y_start": 268,
+            "y_end": 314,
+            "height": 46,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_01\\lines\\line_04.png"
+        },
+        {
+            "line_id": 5,
+            "y_start": 316,
+            "y_end": 363,
+            "height": 47,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_01\\lines\\line_05.png"
+        },
+        {
+            "line_id": 6,
+            "y_start": 368,
+            "y_end": 412,
+            "height": 44,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_01\\lines\\line_06.png"
+        },
+        {
+            "line_id": 7,
+            "y_start": 461,
+            "y_end": 507,
+            "height": 46,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_01\\lines\\line_07.png"
+        },
+        {
+            "line_id": 8,
+            "y_start": 510,
+            "y_end": 555,
+            "height": 45,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_01\\lines\\line_08.png"
+        },
+        {
+            "line_id": 9,
+            "y_start": 652,
+            "y_end": 700,
+            "height": 48,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_01\\lines\\line_09.png"
+        },
+        {
+            "line_id": 10,
+            "y_start": 704,
+            "y_end": 747,
+            "height": 43,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_01\\lines\\line_10.png"
+        },
+        {
+            "line_id": 11,
+            "y_start": 798,
+            "y_end": 843,
+            "height": 45,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_01\\lines\\line_11.png"
+        },
+        {
+            "line_id": 12,
+            "y_start": 942,
+            "y_end": 988,
+            "height": 46,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_01\\lines\\line_12.png"
+        },
+        {
+            "line_id": 13,
+            "y_start": 1085,
+            "y_end": 1134,
+            "height": 49,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_01\\lines\\line_13.png"
+        },
+        {
+            "line_id": 14,
+            "y_start": 1185,
+            "y_end": 1230,
+            "height": 45,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_01\\lines\\line_14.png"
+        },
+        {
+            "line_id": 15,
+            "y_start": 1236,
+            "y_end": 1278,
+            "height": 42,
+            "file": "C:\\handwriting-ai\\data\\processed\\natural\\page_01\\lines\\line_15.png"
+        }
+    ]
+}

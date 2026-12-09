@@ -1,0 +1,51 @@
+[
+    {
+        "line_id": 0,
+        "y_start": 69,
+        "y_end": 189,
+        "height": 120,
+        "width": 2150
+    },
+    {
+        "line_id": 1,
+        "y_start": 256,
+        "y_end": 374,
+        "height": 118,
+        "width": 2150
+    },
+    {
+        "line_id": 2,
+        "y_start": 414,
+        "y_end": 489,
+        "height": 75,
+        "width": 2150
+    },
+    {
+        "line_id": 3,
+        "y_start": 526,
+        "y_end": 645,
+        "height": 119,
+        "width": 2150
+    },
+    {
+        "line_id": 4,
+        "y_start": 692,
+        "y_end": 814,
+        "height": 122,
+        "width": 2150
+    },
+    {
+        "line_id": 5,
+        "y_start": 853,
+        "y_end": 977,
+        "height": 124,
+        "width": 2150
+    },
+    {
+        "line_id": 6,
+        "y_start": 1010,
+        "y_end": 1131,
+        "height": 121,
+        "width": 2150
+    }
+]

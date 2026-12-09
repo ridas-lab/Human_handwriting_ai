@@ -1,0 +1,567 @@
+{
+    "source_sample": "sample_01",
+    "uppercase": [
+        {
+            "character": "A",
+            "index": 0,
+            "x": 77,
+            "y": 49,
+            "width": 38,
+            "height": 68,
+            "file": "data\\processed\\handwriting\\uppercase\\A\\A_001.png"
+        },
+        {
+            "character": "B",
+            "index": 1,
+            "x": 161,
+            "y": 55,
+            "width": 39,
+            "height": 58,
+            "file": "data\\processed\\handwriting\\uppercase\\B\\B_001.png"
+        },
+        {
+            "character": "C",
+            "index": 2,
+            "x": 236,
+            "y": 52,
+            "width": 54,
+            "height": 56,
+            "file": "data\\processed\\handwriting\\uppercase\\C\\C_001.png"
+        },
+        {
+            "character": "D",
+            "index": 3,
+            "x": 323,
+            "y": 52,
+            "width": 40,
+            "height": 59,
+            "file": "data\\processed\\handwriting\\uppercase\\D\\D_001.png"
+        },
+        {
+            "character": "E",
+            "index": 4,
+            "x": 394,
+            "y": 50,
+            "width": 40,
+            "height": 60,
+            "file": "data\\processed\\handwriting\\uppercase\\E\\E_001.png"
+        },
+        {
+            "character": "F",
+            "index": 5,
+            "x": 491,
+            "y": 45,
+            "width": 44,
+            "height": 60,
+            "file": "data\\processed\\handwriting\\uppercase\\F\\F_001.png"
+        },
+        {
+            "character": "G",
+            "index": 6,
+            "x": 569,
+            "y": 45,
+            "width": 54,
+            "height": 57,
+            "file": "data\\processed\\handwriting\\uppercase\\G\\G_001.png"
+        },
+        {
+            "character": "H",
+            "index": 7,
+            "x": 661,
+            "y": 45,
+            "width": 43,
+            "height": 58,
+            "file": "data\\processed\\handwriting\\uppercase\\H\\H_001.png"
+        },
+        {
+            "character": "I",
+            "index": 8,
+            "x": 735,
+            "y": 38,
+            "width": 35,
+            "height": 61,
+            "file": "data\\processed\\handwriting\\uppercase\\I\\I_001.png"
+        },
+        {
+            "character": "J",
+            "index": 9,
+            "x": 809,
+            "y": 42,
+            "width": 53,
+            "height": 68,
+            "file": "data\\processed\\handwriting\\uppercase\\J\\J_001.png"
+        },
+        {
+            "character": "K",
+            "index": 10,
+            "x": 896,
+            "y": 38,
+            "width": 52,
+            "height": 60,
+            "file": "data\\processed\\handwriting\\uppercase\\K\\K_001.png"
+        },
+        {
+            "character": "L",
+            "index": 11,
+            "x": 988,
+            "y": 41,
+            "width": 41,
+            "height": 59,
+            "file": "data\\processed\\handwriting\\uppercase\\L\\L_001.png"
+        },
+        {
+            "character": "M",
+            "index": 12,
+            "x": 1047,
+            "y": 35,
+            "width": 71,
+            "height": 60,
+            "file": "data\\processed\\handwriting\\uppercase\\M\\M_001.png"
+        },
+        {
+            "character": "N",
+            "index": 13,
+            "x": 1145,
+            "y": 30,
+            "width": 44,
+            "height": 68,
+            "file": "data\\processed\\handwriting\\uppercase\\N\\N_001.png"
+        },
+        {
+            "character": "O",
+            "index": 14,
+            "x": 1215,
+            "y": 34,
+            "width": 39,
+            "height": 60,
+            "file": "data\\processed\\handwriting\\uppercase\\O\\O_001.png"
+        },
+        {
+            "character": "P",
+            "index": 15,
+            "x": 1269,
+            "y": 30,
+            "width": 35,
+            "height": 63,
+            "file": "data\\processed\\handwriting\\uppercase\\P\\P_001.png"
+        },
+        {
+            "character": "Q",
+            "index": 16,
+            "x": 1328,
+            "y": 28,
+            "width": 45,
+            "height": 73,
+            "file": "data\\processed\\handwriting\\uppercase\\Q\\Q_001.png"
+        },
+        {
+            "character": "R",
+            "index": 17,
+            "x": 1405,
+            "y": 23,
+            "width": 53,
+            "height": 66,
+            "file": "data\\processed\\handwriting\\uppercase\\R\\R_001.png"
+        },
+        {
+            "character": "S",
+            "index": 18,
+            "x": 1482,
+            "y": 27,
+            "width": 35,
+            "height": 62,
+            "file": "data\\processed\\handwriting\\uppercase\\S\\S_001.png"
+        },
+        {
+            "character": "T",
+            "index": 19,
+            "x": 1543,
+            "y": 29,
+            "width": 59,
+            "height": 54,
+            "file": "data\\processed\\handwriting\\uppercase\\T\\T_001.png"
+        },
+        {
+            "character": "U",
+            "index": 20,
+            "x": 1641,
+            "y": 26,
+            "width": 40,
+            "height": 52,
+            "file": "data\\processed\\handwriting\\uppercase\\U\\U_001.png"
+        },
+        {
+            "character": "V",
+            "index": 21,
+            "x": 1704,
+            "y": 23,
+            "width": 40,
+            "height": 61,
+            "file": "data\\processed\\handwriting\\uppercase\\V\\V_001.png"
+        },
+        {
+            "character": "W",
+            "index": 22,
+            "x": 1779,
+            "y": 16,
+            "width": 67,
+            "height": 66,
+            "file": "data\\processed\\handwriting\\uppercase\\W\\W_001.png"
+        },
+        {
+            "character": "X",
+            "index": 23,
+            "x": 1886,
+            "y": 14,
+            "width": 47,
+            "height": 58,
+            "file": "data\\processed\\handwriting\\uppercase\\X\\X_001.png"
+        },
+        {
+            "character": "Y",
+            "index": 24,
+            "x": 1960,
+            "y": 10,
+            "width": 42,
+            "height": 65,
+            "file": "data\\processed\\handwriting\\uppercase\\Y\\Y_001.png"
+        },
+        {
+            "character": "Z",
+            "index": 25,
+            "x": 2027,
+            "y": 11,
+            "width": 68,
+            "height": 53,
+            "file": "data\\processed\\handwriting\\uppercase\\Z\\Z_001.png"
+        }
+    ],
+    "lowercase": [
+        {
+            "character": "a",
+            "index": 0,
+            "x": 38,
+            "y": 45,
+            "width": 68,
+            "height": 38,
+            "file": "data\\processed\\handwriting\\lowercase\\a\\a_001.png"
+        },
+        {
+            "character": "b",
+            "index": 1,
+            "x": 134,
+            "y": 29,
+            "width": 31,
+            "height": 52,
+            "file": "data\\processed\\handwriting\\lowercase\\b\\b_001.png"
+        },
+        {
+            "character": "c",
+            "index": 2,
+            "x": 180,
+            "y": 48,
+            "width": 59,
+            "height": 35,
+            "file": "data\\processed\\handwriting\\lowercase\\c\\c_001.png"
+        },
+        {
+            "character": "d",
+            "index": 3,
+            "x": 262,
+            "y": 28,
+            "width": 73,
+            "height": 54,
+            "file": "data\\processed\\handwriting\\lowercase\\d\\d_001.png"
+        },
+        {
+            "character": "e",
+            "index": 4,
+            "x": 366,
+            "y": 48,
+            "width": 48,
+            "height": 32,
+            "file": "data\\processed\\handwriting\\lowercase\\e\\e_001.png"
+        },
+        {
+            "character": "f",
+            "index": 5,
+            "x": 436,
+            "y": 36,
+            "width": 49,
+            "height": 74,
+            "file": "data\\processed\\handwriting\\lowercase\\f\\f_001.png"
+        },
+        {
+            "character": "g",
+            "index": 6,
+            "x": 506,
+            "y": 43,
+            "width": 53,
+            "height": 71,
+            "file": "data\\processed\\handwriting\\lowercase\\g\\g_001.png"
+        },
+        {
+            "character": "h",
+            "index": 7,
+            "x": 589,
+            "y": 27,
+            "width": 56,
+            "height": 49,
+            "file": "data\\processed\\handwriting\\lowercase\\h\\h_001.png"
+        },
+        {
+            "character": "i",
+            "index": 8,
+            "x": 667,
+            "y": 21,
+            "width": 49,
+            "height": 57,
+            "file": "data\\processed\\handwriting\\lowercase\\i\\i_001.png"
+        },
+        {
+            "character": "j",
+            "index": 9,
+            "x": 741,
+            "y": 16,
+            "width": 31,
+            "height": 88,
+            "file": "data\\processed\\handwriting\\lowercase\\j\\j_001.png"
+        },
+        {
+            "character": "k",
+            "index": 10,
+            "x": 805,
+            "y": 23,
+            "width": 37,
+            "height": 51,
+            "file": "data\\processed\\handwriting\\lowercase\\k\\k_001.png"
+        },
+        {
+            "character": "l",
+            "index": 11,
+            "x": 868,
+            "y": 18,
+            "width": 50,
+            "height": 55,
+            "file": "data\\processed\\handwriting\\lowercase\\l\\l_001.png"
+        },
+        {
+            "character": "m",
+            "index": 12,
+            "x": 936,
+            "y": 44,
+            "width": 66,
+            "height": 32,
+            "file": "data\\processed\\handwriting\\lowercase\\m\\m_001.png"
+        },
+        {
+            "character": "n",
+            "index": 13,
+            "x": 1036,
+            "y": 36,
+            "width": 46,
+            "height": 32,
+            "file": "data\\processed\\handwriting\\lowercase\\n\\n_001.png"
+        },
+        {
+            "character": "o",
+            "index": 14,
+            "x": 1102,
+            "y": 33,
+            "width": 31,
+            "height": 36,
+            "file": "data\\processed\\handwriting\\lowercase\\o\\o_001.png"
+        },
+        {
+            "character": "p",
+            "index": 15,
+            "x": 1155,
+            "y": 29,
+            "width": 29,
+            "height": 71,
+            "file": "data\\processed\\handwriting\\lowercase\\p\\p_001.png"
+        },
+        {
+            "character": "q",
+            "index": 16,
+            "x": 1205,
+            "y": 30,
+            "width": 46,
+            "height": 61,
+            "file": "data\\processed\\handwriting\\lowercase\\q\\q_001.png"
+        },
+        {
+            "character": "r",
+            "index": 17,
+            "x": 1276,
+            "y": 21,
+            "width": 55,
+            "height": 39,
+            "file": "data\\processed\\handwriting\\lowercase\\r\\r_001.png"
+        },
+        {
+            "character": "s",
+            "index": 18,
+            "x": 1362,
+            "y": 22,
+            "width": 23,
+            "height": 37,
+            "file": "data\\processed\\handwriting\\lowercase\\s\\s_001.png"
+        },
+        {
+            "character": "t",
+            "index": 19,
+            "x": 1409,
+            "y": 0,
+            "width": 39,
+            "height": 64,
+            "file": "data\\processed\\handwriting\\lowercase\\t\\t_001.png"
+        },
+        {
+            "character": "u",
+            "index": 20,
+            "x": 1480,
+            "y": 25,
+            "width": 55,
+            "height": 31,
+            "file": "data\\processed\\handwriting\\lowercase\\u\\u_001.png"
+        },
+        {
+            "character": "v",
+            "index": 21,
+            "x": 1566,
+            "y": 22,
+            "width": 42,
+            "height": 37,
+            "file": "data\\processed\\handwriting\\lowercase\\v\\v_001.png"
+        },
+        {
+            "character": "w",
+            "index": 22,
+            "x": 1632,
+            "y": 19,
+            "width": 70,
+            "height": 33,
+            "file": "data\\processed\\handwriting\\lowercase\\w\\w_001.png"
+        },
+        {
+            "character": "x",
+            "index": 23,
+            "x": 1736,
+            "y": 16,
+            "width": 56,
+            "height": 36,
+            "file": "data\\processed\\handwriting\\lowercase\\x\\x_001.png"
+        },
+        {
+            "character": "y",
+            "index": 24,
+            "x": 1827,
+            "y": 17,
+            "width": 39,
+            "height": 71,
+            "file": "data\\processed\\handwriting\\lowercase\\y\\y_001.png"
+        },
+        {
+            "character": "z",
+            "index": 25,
+            "x": 1902,
+            "y": 10,
+            "width": 42,
+            "height": 31,
+            "file": "data\\processed\\handwriting\\lowercase\\z\\z_001.png"
+        }
+    ],
+    "numbers": [
+        {
+            "character": "0",
+            "index": 0,
+            "x": 74,
+            "y": 25,
+            "width": 37,
+            "height": 44,
+            "file": "data\\processed\\handwriting\\numbers\\0\\0_001.png"
+        },
+        {
+            "character": "1",
+            "index": 1,
+            "x": 149,
+            "y": 20,
+            "width": 8,
+            "height": 44,
+            "file": "data\\processed\\handwriting\\numbers\\1\\1_001.png"
+        },
+        {
+            "character": "2",
+            "index": 2,
+            "x": 192,
+            "y": 16,
+            "width": 38,
+            "height": 52,
+            "file": "data\\processed\\handwriting\\numbers\\2\\2_001.png"
+        },
+        {
+            "character": "3",
+            "index": 3,
+            "x": 252,
+            "y": 16,
+            "width": 44,
+            "height": 46,
+            "file": "data\\processed\\handwriting\\numbers\\3\\3_001.png"
+        },
+        {
+            "character": "4",
+            "index": 4,
+            "x": 329,
+            "y": 13,
+            "width": 38,
+            "height": 48,
+            "file": "data\\processed\\handwriting\\numbers\\4\\4_001.png"
+        },
+        {
+            "character": "5",
+            "index": 5,
+            "x": 395,
+            "y": 14,
+            "width": 48,
+            "height": 45,
+            "file": "data\\processed\\handwriting\\numbers\\5\\5_001.png"
+        },
+        {
+            "character": "6",
+            "index": 6,
+            "x": 467,
+            "y": 11,
+            "width": 34,
+            "height": 48,
+            "file": "data\\processed\\handwriting\\numbers\\6\\6_001.png"
+        },
+        {
+            "character": "7",
+            "index": 7,
+            "x": 537,
+            "y": 15,
+            "width": 39,
+            "height": 47,
+            "file": "data\\processed\\handwriting\\numbers\\7\\7_001.png"
+        },
+        {
+            "character": "8",
+            "index": 8,
+            "x": 616,
+            "y": 7,
+            "width": 34,
+            "height": 56,
+            "file": "data\\processed\\handwriting\\numbers\\8\\8_001.png"
+        },
+        {
+            "character": "9",
+            "index": 9,
+            "x": 691,
+            "y": 14,
+            "width": 37,
+            "height": 46,
+            "file": "data\\processed\\handwriting\\numbers\\9\\9_001.png"
+        }
+    ]
+}

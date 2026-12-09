@@ -1,0 +1,58 @@
+{
+    "line": "line_06",
+    "image_width": 2150,
+    "image_height": 121,
+    "kernel_width": 13,
+    "kernel_height": 3,
+    "words": [
+        {
+            "word_id": 0,
+            "x_start": 59,
+            "x_end": 355,
+            "width": 296,
+            "height": 121
+        },
+        {
+            "word_id": 1,
+            "x_start": 435,
+            "x_end": 518,
+            "width": 83,
+            "height": 121
+        },
+        {
+            "word_id": 2,
+            "x_start": 577,
+            "x_end": 798,
+            "width": 221,
+            "height": 121
+        },
+        {
+            "word_id": 3,
+            "x_start": 859,
+            "x_end": 1127,
+            "width": 268,
+            "height": 121
+        },
+        {
+            "word_id": 4,
+            "x_start": 1248,
+            "x_end": 1466,
+            "width": 218,
+            "height": 121
+        },
+        {
+            "word_id": 5,
+            "x_start": 1512,
+            "x_end": 1639,
+            "width": 127,
+            "height": 121
+        },
+        {
+            "word_id": 6,
+            "x_start": 1676,
+            "x_end": 1851,
+            "width": 175,
+            "height": 121
+        }
+    ]
+}
